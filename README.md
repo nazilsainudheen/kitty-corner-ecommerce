@@ -1,16 +1,17 @@
-# Online Watch Store
+# Kitty Corner
 
-An e-commerce web application developed using Python and Django.
+A simple e-commerce website developed for online product browsing and management.
 
 ## Features
-- Product listing
-- Backend logic using Django
-- Database integration
-- MVC architecture
+- Product listing and display
+- Responsive user interface using HTML and CSS
+- Backend functionality using PHP
+- Database integration for storing product details
+- CRUD operations for product management
 
 ## Technologies Used
-- Python
-- Django
 - HTML
 - CSS
+- PHP
 - MySQL
+
